@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YourDomain.com - Buy Premium Subdomains</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+            color: #333;
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: url('https://via.placeholder.com/1920x1080?text=Abstract+Background') no-repeat center/cover; /* Replace with your image */
+            animation: fadeIn 2s ease-in;
+        }
+        .hero h1 {
+            font-size: 3em;
+            animation: slideIn 1.5s ease-out;
+        }
+        .hero p {
+            font-size: 1.5em;
+            animation: fadeIn 2s ease-in 0.5s;
+            opacity: 0;
+            animation-fill-mode: forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideIn {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        .subdomains {
+            max-width: 1200px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .card button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .card button:hover {
+            background: #0056b3;
+        }
+        .form-section {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .form-section input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .form-section button {
+            width: 100%;
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .form-section button:hover {
+            background: #218838;
+        }
+        #form-message {
+            margin-top: 10px;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <h1>Welcome to YourDomain.com</h1>
+        <p>Own your piece of the web with premium subdomains. Easy setup, instant activation.</p>
+    </section>
+
+    <section class="subdomains">
+        <div class="card">
+            <h2>blog.yourdomain.com</h2>
+            <p>Perfect for personal blogging. $10/year.</p>
+            <button onclick="alert('Redirecting to purchase...')">Buy Now</button>
+        </div>
+        <div class="card">
+            <h2>shop.yourdomain.com</h2>
+            <p>Ideal for e-commerce stores. $15/year.</p>
+            <button onclick="alert('Redirecting to purchase...')">Buy Now</button>
+        </div>
+        <div class="card">
+            <h2>app.yourdomain.com</h2>
+            <p>For custom apps or projects. $20/year.</p>
+            <button onclick="alert('Redirecting to purchase...')">Buy Now</button>
+        </div>
+        <!-- Add more cards as needed -->
+    </section>
+
+    <section class="form-section">
+        <h2>Request a Custom Subdomain</h2>
+        
